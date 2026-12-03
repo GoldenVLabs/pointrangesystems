@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="images/brand/logo-horizontal.png" width="450" alt="PointRange Systems">
+  <img src="images/brand/01_full-logo_for-dark-products_transparent.png" width="450" alt="PointRange Systems">
 </p>
 
 <h3 align="center">Oregon Roots. Remote Reach.</h3>
